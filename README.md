@@ -30,14 +30,14 @@
 
 ```mermaid
 flowchart TD
-    A["أنا: ملاحظات يومية"] --> B["المساعد: يرتب ويكشف النواقص"]
-    B --> C{"فيه نواقص؟"}
-    C -->|نعم| D["أنا: أجيب عن الأسئلة"]
-    D --> E["المساعد: يكتب المسودة ويجمع الساعات"]
-    C -->|لا| E
-    E --> F{"أنا: هل التقرير صحيح؟"}
-    F -->|يحتاج تعديلًا| E
-    F -->|معتمد| G["أنا: أحفظ التقرير وأرسله"]
+    A["Me: daily notes"] --> B["Assistant: organizes notes and finds gaps"]
+    B --> C{"Anything missing?"}
+    C -->|Yes| D["Me: answer the questions"]
+    D --> E["Assistant: writes the draft and adds up the hours"]
+    C -->|No| E
+    E --> F{"Me: is the report correct?"}
+    F -->|Needs changes| E
+    F -->|Approved| G["Me: save and send the report"]
 ```
 
 نقطة القرار البشري: لا يصبح التقرير نهائيًا إلا إذا كتبت «معتمد».
